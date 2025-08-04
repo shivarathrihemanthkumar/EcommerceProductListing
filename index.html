@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecommerce Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Ecommerce Product Listing</h1>
+  <div id="categories">
+    <button onclick="filterCategory('all')">All</button>
+    <button onclick="filterCategory('electronics')">Electronics</button>
+    <button onclick="filterCategory('clothing')">Clothing</button>
+    <button onclick="filterCategory('accessories')">Accessories</button>
+  </div>
+  <div id="filter">
+    <label for="priceRange">Price below: ₹<span id="priceValue">5000</span></label>
+    <input type="range" id="priceRange" min="0" max="10000" value="5000" oninput="updatePrice(this.value)" />
+  </div>
+  <div id="products" class="product-grid"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
